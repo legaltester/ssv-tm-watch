@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-10T19:41:19.261Z",
+  "fetched_at": "2026-12-11T20:46:50.865Z",
   "sources": {
-    "tmview": "unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+    "tmview": "unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
   },
   "national_source_health": {
     "US-99104870": "ok",
@@ -29,7 +29,7 @@
       "app": "99104870",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -55,7 +55,7 @@
       "app": "99104968",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -81,7 +81,7 @@
       "app": "019056030",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -92,7 +92,7 @@
           "cancellation"
         ],
         "textHash": 6192,
-        "sample": "eSearch plus\nThe EUIPO’s database access\nSearch\nAdvanced search\nEUTM file information\nSSV\n019056030\n eRegister\n Certificate\n Print\nLog in to access advanced functionalities Log in Sign up\nTimeline\n17/07/2024\nEUTM applicationreceived\n22/08/2024\nApplicationpublished\nExamination\n0 oppositions received\n22/11/2024\nEnd ofopposition period\n02/12/2024\nEUTM registeredand published\nOpposition proceedings\n17/07/2034\nEUTM expiry date\n10/12/2026\nRegistered EUTM\nActions and communications\nEUTM\nTrade mark information\nName\nSSV\nFiling number\n019056030\nBasis\nEUTM on which IA is based\nDate of receipt\n17/07/2024\nType\nWord\nNature\nIndividual\nNice classes\n9, 42 ( Nice Classification )\nVienna Classification\nFiling date\n17/07/2024\nRegistration date\n29/11/2024\nExpiry date\n17/07/2034\nDesignation date\nFiling language\nPortuguese\nSecond language\nEnglish\nApplication reference\n2.54APC/HL\nTrade mark status\nRegistered\nAc"
+        "sample": "eSearch plus\nThe EUIPO’s database access\nSearch\nAdvanced search\nEUTM file information\nSSV\n019056030\n eRegister\n Certificate\n Print\nLog in to access advanced functionalities Log in Sign up\nTimeline\n17/07/2024\nEUTM applicationreceived\n22/08/2024\nApplicationpublished\nExamination\n0 oppositions received\n22/11/2024\nEnd ofopposition period\n02/12/2024\nEUTM registeredand published\nOpposition proceedings\n17/07/2034\nEUTM expiry date\n11/12/2026\nRegistered EUTM\nActions and communications\nEUTM\nTrade mark information\nName\nSSV\nFiling number\n019056030\nBasis\nEUTM on which IA is based\nDate of receipt\n17/07/2024\nType\nWord\nNature\nIndividual\nNice classes\n9, 42 ( Nice Classification )\nVienna Classification\nFiling date\n17/07/2024\nRegistration date\n29/11/2024\nExpiry date\n17/07/2034\nDesignation date\nFiling language\nPortuguese\nSecond language\nEnglish\nApplication reference\n2.54APC/HL\nTrade mark status\nRegistered\nAc"
       },
       "discrepancy": {
         "comparable": false
@@ -105,7 +105,7 @@
       "app": "019070030",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -116,7 +116,7 @@
           "cancellation"
         ],
         "textHash": 5959,
-        "sample": "eSearch plus\nThe EUIPO’s database access\nSearch\nAdvanced search\nEUTM file information\nssv.network\n019070030\n eRegister\n Certificate\n Print\nLog in to access advanced functionalities Log in Sign up\nTimeline\n21/08/2024\nEUTM applicationreceived\n04/10/2024\nApplicationpublished\nExamination\n0 oppositions received\n07/01/2025\nEnd ofopposition period\n22/01/2025\nEUTM registeredand published\nOpposition proceedings\n21/08/2034\nEUTM expiry date\n10/12/2026\nRegistered EUTM\nActions and communications\nEUTM\nTrade mark information\nName\nssv.network\nFiling number\n019070030\nBasis\nEUTM\nDate of receipt\n21/08/2024\nType\nFigurative\nNature\nIndividual\nNice classes\n9, 42 ( Nice Classification )\nVienna Classification\n26.07.05 ( Vienna Classification )\nFiling date\n21/08/2024\nRegistration date\n11/01/2025\nExpiry date\n21/08/2034\nDesignation date\nFiling language\nPortuguese\nSecond language\nEnglish\nApplication reference\n03.285"
+        "sample": "eSearch plus\nThe EUIPO’s database access\nSearch\nAdvanced search\nEUTM file information\nssv.network\n019070030\n eRegister\n Certificate\n Print\nLog in to access advanced functionalities Log in Sign up\nTimeline\n21/08/2024\nEUTM applicationreceived\n04/10/2024\nApplicationpublished\nExamination\n0 oppositions received\n07/01/2025\nEnd ofopposition period\n22/01/2025\nEUTM registeredand published\nOpposition proceedings\n21/08/2034\nEUTM expiry date\n11/12/2026\nRegistered EUTM\nActions and communications\nEUTM\nTrade mark information\nName\nssv.network\nFiling number\n019070030\nBasis\nEUTM\nDate of receipt\n21/08/2024\nType\nFigurative\nNature\nIndividual\nNice classes\n9, 42 ( Nice Classification )\nVienna Classification\n26.07.05 ( Vienna Classification )\nFiling date\n21/08/2024\nRegistration date\n11/01/2025\nExpiry date\n21/08/2034\nDesignation date\nFiling language\nPortuguese\nSecond language\nEnglish\nApplication reference\n03.285"
       },
       "discrepancy": {
         "comparable": false
@@ -129,7 +129,7 @@
       "app": "UK00004152137",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -150,7 +150,7 @@
       "app": "UK00004152144",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -171,7 +171,7 @@
       "app": "2541093",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -195,7 +195,7 @@
       "app": "2541094",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -219,7 +219,7 @@
       "app": "2398060",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -227,7 +227,7 @@
         "statusLine": null,
         "flags": [],
         "textHash": 239,
-        "sample": "block\nWeb Page Blocked!\nThe page cannot be displayed. Please contact the administrator for additional information.\nURL: ised-isde.canada.ca/cipo/trademark-search/2398060\nClient IP: 4.149.238.250\nAttack ID: 20000051\nMessage ID: 018486038000"
+        "sample": "block\nWeb Page Blocked!\nThe page cannot be displayed. Please contact the administrator for additional information.\nURL: ised-isde.canada.ca/cipo/trademark-search/2398060\nClient IP: 20.221.61.237\nAttack ID: 20000051\nMessage ID: 010647755044"
       },
       "discrepancy": {
         "comparable": false
@@ -240,7 +240,7 @@
       "app": "2398059",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -248,7 +248,7 @@
         "statusLine": null,
         "flags": [],
         "textHash": 239,
-        "sample": "block\nWeb Page Blocked!\nThe page cannot be displayed. Please contact the administrator for additional information.\nURL: ised-isde.canada.ca/cipo/trademark-search/2398059\nClient IP: 4.149.238.250\nAttack ID: 20000051\nMessage ID: 018486038866"
+        "sample": "block\nWeb Page Blocked!\nThe page cannot be displayed. Please contact the administrator for additional information.\nURL: ised-isde.canada.ca/cipo/trademark-search/2398059\nClient IP: 20.221.61.237\nAttack ID: 20000051\nMessage ID: 010647755834"
       },
       "discrepancy": {
         "comparable": false
@@ -261,7 +261,7 @@
       "app": "1290682",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": false,
@@ -278,7 +278,7 @@
       "app": "940265788",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -300,7 +300,7 @@
       "app": "940266032",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -322,7 +322,7 @@
       "app": "940267160",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
@@ -344,7 +344,7 @@
       "app": "940267543",
       "tmView": {
         "ok": false,
-        "reason": "tmview sweep unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+        "reason": "tmview sweep unavailable: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tmdn.org/tmview/\nCall log:\n  - navigating to \"https://www.tmdn.org/tmview/\", waiting until \"domcontentloaded\"\n"
       },
       "national": {
         "ok": true,
