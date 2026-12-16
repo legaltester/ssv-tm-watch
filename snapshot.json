@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T00:17:15.236Z",
+  "fetched_at": "2026-12-16T15:20:27.373Z",
   "sources": {
     "tmview": "unavailable: page.evaluate: SyntaxError: Unexpected token '<', \"<html><hea\"... is not valid JSON"
   },
@@ -226,8 +226,8 @@
         "source": "scrape",
         "statusLine": null,
         "flags": [],
-        "textHash": 239,
-        "sample": "block\nWeb Page Blocked!\nThe page cannot be displayed. Please contact the administrator for additional information.\nURL: ised-isde.canada.ca/cipo/trademark-search/2398060\nClient IP: 20.169.120.85\nAttack ID: 20000051\nMessage ID: 010712411282"
+        "textHash": 238,
+        "sample": "block\nWeb Page Blocked!\nThe page cannot be displayed. Please contact the administrator for additional information.\nURL: ised-isde.canada.ca/cipo/trademark-search/2398060\nClient IP: 57.151.87.19\nAttack ID: 20000051\nMessage ID: 010719942294"
       },
       "discrepancy": {
         "comparable": false
@@ -247,8 +247,8 @@
         "source": "scrape",
         "statusLine": null,
         "flags": [],
-        "textHash": 239,
-        "sample": "block\nWeb Page Blocked!\nThe page cannot be displayed. Please contact the administrator for additional information.\nURL: ised-isde.canada.ca/cipo/trademark-search/2398059\nClient IP: 20.169.120.85\nAttack ID: 20000051\nMessage ID: 010712411745"
+        "textHash": 238,
+        "sample": "block\nWeb Page Blocked!\nThe page cannot be displayed. Please contact the administrator for additional information.\nURL: ised-isde.canada.ca/cipo/trademark-search/2398059\nClient IP: 57.151.87.19\nAttack ID: 20000051\nMessage ID: 010719942929"
       },
       "discrepancy": {
         "comparable": false
